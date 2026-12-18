@@ -6,7 +6,7 @@ utf8::all - turn on Unicode - all of it
 
 # VERSION
 
-version 0.026\_001
+version 0.027
 
 # SYNOPSIS
 

@@ -1,6 +1,8 @@
 Revision history for Perl module {{$dist->name}}
 
 {{$NEXT}}
+
+0.027     2026-12-18
   * Documentation uses American English spelling
   * Test packages renamed to UpperCamelCase (naming conventions)
   * The Markdown README is now README.md (was README.mkdn)
